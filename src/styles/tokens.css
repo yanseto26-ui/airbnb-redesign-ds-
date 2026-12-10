@@ -1,0 +1,127 @@
+/* ==========================================================================
+   Airbnb Redesign — AI-Readable Design System Tokens
+   Layer 1: Primitives -> Layer 2: Semantic Roles -> Layer 3: Component Tokens
+   Aligned with SD3781 Assignment 2 (Carbon / Material 3 / Airbnb UI Kit)
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     1. PRIMITIVE TOKENS (Raw palette scale — never used directly in pages)
+     ------------------------------------------------------------------------ */
+  --primitive-white: #ffffff;
+  --primitive-gray-50: #f7f7f7;
+  --primitive-gray-100: #ebebeb;
+  --primitive-gray-200: #dddddd;
+  --primitive-gray-300: #b0b0b0;
+  --primitive-gray-500: #717171;
+  --primitive-gray-800: #333333;
+  --primitive-gray-900: #222222;
+  --primitive-black: #000000;
+
+  --primitive-rausch-400: #ff5a76;
+  --primitive-rausch-500: #ff385c;
+  --primitive-rausch-600: #e61e4d;
+  --primitive-magenta-600: #d70466;
+  --primitive-rausch-tint: #fff0f4;
+
+  --primitive-green-700: #008a05;
+  --primitive-red-700: #c13515;
+  --primitive-amber-600: #b45309;
+
+  /* ------------------------------------------------------------------------
+     2. SEMANTIC TOKENS (Role-based names for people and AI agents)
+     ------------------------------------------------------------------------ */
+  --color-bg-primary: var(--primitive-white);
+  --color-bg-secondary: var(--primitive-gray-50);
+  --color-bg-tertiary: var(--primitive-gray-100);
+  --color-bg-hover: var(--primitive-gray-50);
+  --color-bg-selected: var(--primitive-gray-900);
+  --color-bg-disabled: var(--primitive-gray-100);
+  --color-bg-callout-accent: var(--primitive-rausch-tint);
+
+  --color-text-primary: var(--primitive-gray-900);
+  --color-text-secondary: var(--primitive-gray-500);
+  --color-text-muted: var(--primitive-gray-300);
+  --color-text-inverse: var(--primitive-white);
+  --color-text-disabled: var(--primitive-gray-300);
+
+  --color-brand-primary: var(--primitive-rausch-500);
+  --color-brand-hover: var(--primitive-rausch-600);
+  --color-brand-gradient: linear-gradient(90deg, #e61e4d 0%, #e31c5f 50%, #d70466 100%);
+  --color-brand-gradient-hover: linear-gradient(90deg, #d70466 0%, #bd1e59 100%);
+
+  --color-border-subtle: var(--primitive-gray-200);
+  --color-border-default: var(--primitive-gray-300);
+  --color-border-strong: var(--primitive-gray-900);
+  --color-border-disabled: var(--primitive-gray-200);
+
+  --color-status-success: var(--primitive-green-700);
+  --color-status-danger: var(--primitive-red-700);
+  --color-focus-ring: 0 0 0 2px var(--primitive-white), 0 0 0 4px var(--primitive-gray-900);
+
+  /* Typography */
+  --font-family-sans: 'Plus Jakarta Sans', 'Circular', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 22px;
+  --font-size-2xl: 26px;
+  --font-size-3xl: 32px;
+
+  --line-height-tight: 1.2;
+  --line-height-snug: 1.35;
+  --line-height-normal: 1.5;
+
+  /* Spacing Scale (4px / 8px grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* Layout (1440px Desktop Frame) */
+  --layout-max-width: 1440px;
+  --layout-content-width: 1280px;
+  --layout-gutter-desktop: 80px;
+  --layout-section-gap: 48px;
+
+  /* Shape / Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 8px 28px rgba(0, 0, 0, 0.18);
+
+  /* ------------------------------------------------------------------------
+     3. COMPONENT TOKENS
+     ------------------------------------------------------------------------ */
+  --button-primary-bg: var(--color-brand-gradient);
+  --button-primary-text: var(--color-text-inverse);
+  --button-secondary-bg: var(--color-bg-selected);
+  --button-secondary-text: var(--color-text-inverse);
+  --button-tertiary-bg: var(--color-bg-primary);
+  --button-tertiary-border: var(--color-border-strong);
+  --button-radius: var(--radius-sm);
+
+  --chip-bg-default: var(--color-bg-primary);
+  --chip-bg-hover: var(--color-bg-hover);
+  --chip-bg-selected: var(--color-bg-selected);
+  --chip-border-default: var(--color-border-subtle);
+  --chip-radius: var(--radius-pill);
+
+  --card-radius: var(--radius-md);
+  --card-border: 1px solid var(--color-border-subtle);
+  --card-bg: var(--color-bg-primary);
+}

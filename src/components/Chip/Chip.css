@@ -1,0 +1,40 @@
+.ab-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  padding: 0 var(--space-4);
+  border-radius: var(--chip-radius);
+  border: 1px solid var(--chip-border-default);
+  background: var(--chip-bg-default);
+  color: var(--color-text-primary);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.ab-chip:hover:not(:disabled):not(.ab-chip--selected) {
+  background: var(--chip-bg-hover);
+  border-color: var(--color-border-strong);
+}
+
+.ab-chip:focus-visible {
+  outline: none;
+  box-shadow: var(--color-focus-ring);
+}
+
+.ab-chip--selected {
+  background: var(--chip-bg-selected);
+  color: var(--color-text-inverse);
+  border-color: var(--chip-bg-selected);
+}
+
+.ab-chip:disabled {
+  background: var(--color-bg-disabled);
+  color: var(--color-text-disabled);
+  border-color: var(--color-border-disabled);
+  cursor: not-allowed;
+  pointer-events: none;
+}

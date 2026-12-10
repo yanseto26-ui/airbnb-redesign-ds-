@@ -1,0 +1,52 @@
+.ab-service-tab {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  background: transparent;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+  color: var(--color-text-inverse);
+}
+
+.ab-service-tab__icon-box {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.94);
+  border: 2px solid transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ab-service-tab:hover .ab-service-tab__icon-box {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.ab-service-tab--active .ab-service-tab__icon-box {
+  border-color: var(--color-brand-primary);
+  box-shadow: 0 0 0 2px rgba(255, 56, 92, 0.28), var(--shadow-md);
+}
+
+.ab-service-tab__icon {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.ab-service-tab__label {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
+.ab-service-tab--active .ab-service-tab__label {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
